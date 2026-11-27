@@ -1,0 +1,401 @@
+/* =================================
+   SWEET TREATS BAKERY
+   COMPLETE STYLE.CSS
+================================= */
+
+/* GENERAL SETTINGS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    background-color: #fffaf5;
+    color: #754044;
+    line-height: 1.6;
+}
+
+/* NAVIGATION BAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #8b4545;
+    padding: 18px 35px;
+    color: white;
+    flex-wrap: wrap;
+}
+
+.navbar h2 {
+    font-size: 23px;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: #ffd6c9;
+}
+
+/* HOME SECTION */
+.hero {
+    min-height: 400px;
+    background: linear-gradient(
+        rgba(70, 30, 30, 0.55),
+        rgba(70, 30, 30, 0.55)
+    ),
+    url("https://images.unsplash.com/photo-1509440159596-0249088772ff?w=1400")
+    center/cover no-repeat;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 50px 20px;
+    color: white;
+}
+
+.hero h2 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 19px;
+    margin-bottom: 25px;
+}
+
+/* COMMON BUTTON */
+.btn,
+button {
+    background: #a95757;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 15px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover,
+button:hover {
+    background: #713636;
+    transform: translateY(-3px);
+}
+
+/* MENU SECTION */
+#menu {
+    padding: 55px 20px;
+    text-align: center;
+    background: #fffaf5;
+}
+
+#menu h2 {
+    font-size: 32px;
+    color: #8b4545;
+    margin-bottom: 35px;
+}
+
+.products {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.product {
+    width: 280px;
+    padding: 20px;
+    background: #fff0e6;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.10);
+    transition: 0.3s;
+}
+
+.product:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+.product img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+.product h3 {
+    color: #8b4545;
+    margin-bottom: 8px;
+}
+
+.product p {
+    font-size: 19px;
+    font-weight: bold;
+    color: #a95757;
+    margin-bottom: 15px;
+}
+
+/* ABOUT US SECTION */
+#about {
+    background: #fff0e6;
+    color: #754044;
+    padding: 55px 25px;
+    text-align: center;
+}
+
+#about h2 {
+    color: #8b4545;
+    font-size: 30px;
+    margin-bottom: 18px;
+}
+
+#about p {
+    max-width: 750px;
+    margin: auto;
+    font-size: 17px;
+    line-height: 1.9;
+}
+
+/* CUSTOMER REVIEWS SECTION */
+#reviews {
+    background: #fffaf5;
+    padding: 55px 20px;
+    text-align: center;
+    color: #754044;
+}
+
+#reviews h2 {
+    font-size: 30px;
+    color: #8b4545;
+    margin-bottom: 25px;
+}
+
+.review-form {
+    max-width: 450px;
+    margin: 25px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.10);
+}
+
+.review-form h3 {
+    margin-bottom: 15px;
+    color: #8b4545;
+}
+
+.review-form input,
+.review-form select,
+.review-form textarea {
+    width: 100%;
+    padding: 13px;
+    margin: 10px 0;
+    border: 1px solid #d9b5a8;
+    border-radius: 8px;
+    font-size: 15px;
+    font-family: inherit;
+}
+
+.review-form textarea {
+    height: 110px;
+    resize: vertical;
+}
+
+.review-form button {
+    width: 100%;
+    margin-top: 10px;
+    border-radius: 8px;
+}
+
+#reviewList {
+    margin-top: 25px;
+}
+
+.customer-review {
+    background: white;
+    padding: 20px;
+    margin: 15px auto;
+    max-width: 450px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    text-align: left;
+}
+
+.customer-review h3 {
+    color: #8b4545;
+}
+
+.customer-review p {
+    margin-top: 8px;
+}
+
+/* CONTACT SECTION */
+#contact {
+    background: #fff0e6;
+    color: #754044;
+    padding: 55px 25px;
+    text-align: center;
+}
+
+#contact h2 {
+    color: #8b4545;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+#contact p {
+    font-size: 17px;
+    line-height: 2;
+}
+
+/* FOOTER */
+footer {
+    background: #713636;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* MOBILE RESPONSIVE DESIGN */
+@media screen and (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+        padding: 18px;
+    }
+
+    .navbar ul {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .navbar h2 {
+        font-size: 21px;
+    }
+
+    .hero h2 {
+        font-size: 30px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .products {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .product {
+        width: 90%;
+        max-width: 350px;
+    }
+
+    #menu h2,
+    #about h2,
+    #reviews h2,
+    #contact h2 {
+        font-size: 25px;
+    }
+}
+/* CART QUANTITY BUTTONS */
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    background: white;
+    padding: 18px;
+    margin: 12px auto;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+.cart-item button {
+    padding: 8px 14px;
+    border-radius: 8px;
+    background: #8b4545;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.cart-item button:hover {
+    background: #713636;
+}
+/* CHECKOUT FORM */
+
+#checkoutForm {
+    max-width: 500px;
+    margin: 25px auto;
+    padding: 25px;
+    background: #fff8ed;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(70, 40, 20, 0.12);
+}
+
+#checkoutForm input,
+#checkoutForm textarea {
+    width: 100%;
+    padding: 13px;
+    margin: 10px 0;
+    border: 1px solid #c8a989;
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-size: 15px;
+    background: white;
+}
+
+#checkoutForm textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+#checkoutForm button {
+    width: 100%;
+    padding: 14px;
+    background: #6f3e26;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#checkoutForm button:hover {
+    background: #4b2919;
+}
+
+#orderMessage {
+    text-align: center;
+    line-height: 2;
+    font-weight: bold;
+    margin: 20px;
+}

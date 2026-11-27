@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" 
+content="width=device-width, initial-scale=1.0">
+    <title>sweet treats bakery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <h2>🍰Sweet Treats Bakery</h2>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#cart">🛒 Cart <span id="cartCount">0</span></a></li>
+        </ul>
+    </nav>
+
+    <header>
+        <h1>Welcome to Sweet Treats Bakery</h1>
+        <p>Where every bite is a delight!</p>
+    </header>
+    <section id="home" class="hero">
+        <h2>Freshly Baked Happiness!</h2>
+        <p>Delicious cakes, cookies and pastries made with love.</p>
+        <a href="#menu" class="btn">Explore Menu</a>
+    </section>
+    <header>   
+    <section id="menu">
+    <h2>Our Special Menu</h2>
+<div class="products">
+
+  <div class="product">
+    <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600" alt="Chocolate Truffle Cake">
+    <h3>Chocolate Truffle Cake</h3>
+    <p>₹650</p>
+    <button onclick="addToCart('Chocolate Truffle Cake',650)">Add to Cart</button>
+  </div>
+
+  <div class="product">
+    <img src="https://images.unsplash.com/photo-1586788680434-30d324b2d46f?w=600" alt="Red Velvet Cake">
+    <h3>Red Velvet Cake</h3>
+    <p>₹750</p>
+    <button onclick="addToCart('Red Velvet Cake',750)">Add to Cart</button>
+  </div>
+
+  <div class="product">
+    <img src="https://images.unsplash.com/photo-1606890737304-57a1ca8a5b62?w=600" alt="Black Forest Cake">
+    <h3>Black Forest Cake</h3>
+    <p>₹550</p>
+    <button onclick="addToCart('Black Forest Cake',550)">Add to Cart</button>
+  </div>
+
+  <div class="product">
+    <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=600" alt="Pineapple Cake">
+    <h3>Pineapple Cake</h3>
+    <p>₹500</p>
+    <button onclick="addToCart('Pineapple Cake',500)">Add to Cart</button>
+  </div>
+
+  <div class="product">
+    <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=600" alt="Chocolate Pastry">
+    <h3>Chocolate Pastry</h3>
+    <p>₹90</p>
+    <button onclick="addToCart('Chocolate Pastry',90)">Add to Cart</button>
+  </div>
+
+  <div class="product">
+    <img src="https://images.unsplash.com/photo-1576618148400-f54bed99fcfd?w=600" alt="Vanilla Pastry">
+    <h3>Vanilla Pastry</h3>
+    <p>₹80</p>
+    <button onclick="addToCart('Vanilla Pastry',80)">Add to Cart</button>
+  </div>
+
+  <div class="product">
+    <img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?w=600" alt="Strawberry Pastry">
+    <h3>Strawberry Pastry</h3>
+    <p>₹100</p>
+    <button onclick="addToCart('Strawberry Pastry',100)">Add to Cart</button>
+  </div>
+
+  <div class="product">
+    <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=600" alt="Chocolate Brownie">
+    <h3>Chocolate Brownie</h3>
+    <p>₹120</p>
+    <button onclick="addToCart('Chocolate Brownie',120)">Add to Cart</button>
+  </div>
+
+  <div class="product">
+    <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=600" alt="Chocolate Chip Cookies">
+    <h3>Choco-chip Cookies</h3>
+    <p>₹60</p>
+    <button onclick="addToCart('Choco-chip Cookies',60)">Add to Cart</button>
+  </div>
+
+  <div class="product">
+    <img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=600" alt="Butter Cookies">
+    <h3>Butter Cookies</h3>
+    <p>₹50</p>
+    <button onclick="addToCart('Butter Cookies',50)">Add to Cart</button>
+  </div>
+  <div class="product">
+    <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=600" alt="Chocolate Donut">
+    <h3>Chocolate Donut</h3>
+    <p>₹80</p>
+    <button onclick="addToCart('Chocolate Donut',80)">Add to Cart</button>
+  </div>
+  <div class="product">
+    <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=600" alt="Glazed Donut">
+    <h3>Glazed Donut</h3>
+    <p>₹70</p>
+    <button onclick="addToCart('Glazed Donut',70)">Add to Cart</button>
+  </div>
+  <div class="product">
+    <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=500" alt="Fresh Buns">
+    <h3>Fresh Buns</h3>
+    <p>₹40</p>
+    <button onclick="addToCart('Fresh Buns',40)">Add to Cart</button>
+  </div>
+
+  <div class="product">
+    <img src="https://images.unsplash.com/photo-1624353365286-3f8d62daad51?w=600" alt="Chocolate Lava Cake">
+    <h3>Chocolate Lava Cake</h3>
+    <p>₹130</p>
+    <button onclick="addToCart('Chocolate Lava Cake',130)">Add to Cart</button>
+  </div>
+  <div class="product">
+    <img src="https://images.unsplash.com/photo-1519869325930-281384150729?w=600" alt="Chocolate Cupcake">
+    <h3>Chocolate Cupcake</h3>
+    <p>₹70</p>
+    <button onclick="addToCart('Chocolate Cupcake',70)">Add to Cart</button>
+  </div>
+
+</div>
+</section>
+<!-- SHOPPING CART SECTION -->
+<section id="cart">
+    <h2>🛒 My Shopping Cart</h2>
+
+    <div id="cartItems">
+        Your cart is empty!
+    </div>
+
+    <h3>Total: ₹<span id="total">0</span></h3>
+
+    <button onclick="clearCart()">Clear Cart</button>
+</section>
+<h3>Customer Details</h3>
+
+<form id="checkoutForm" onsubmit="placeOrder(event)">
+
+    <input
+        type="text"
+        id="customerName"
+        placeholder="Enter Your Name"
+        required
+    >
+
+    <input
+        type="tel"
+        id="customerPhone"
+        placeholder="Enter Mobile Number"
+        pattern="[0-9]{10}"
+        required
+    >
+
+    <textarea
+        id="customerAddress"
+        placeholder="Enter Delivery Address"
+        required
+    ></textarea>
+
+    <button type="submit">
+        Place Order
+    </button>
+
+</form>
+
+<p id="orderMessage"></p>
+
+
+    <section id="about">
+        <h2>About Us</h2>
+        <p>We make fresh and delicious bakery products every day!</p>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: sweet treats bakery@example.com</p>
+    </section>
+
+    <footer>
+        <p>© 2026 sweet treats bakery</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
